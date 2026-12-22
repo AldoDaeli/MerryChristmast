@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Christmas snow globe</title>
+<meta name="claude:search" content="A Christmas and New Year 2027 greeting as a realistic 3D world. A glass snow globe holds a log cabin on a velvet-ribboned gift box, with a morning or snowy night mood. Tap the cabin to step inside a warm wooden room with a fireplace, Christmas tree and snowy window, where a greeting card for Ella from Elly opens on the table next to a music box with a rack of carol cylinders and a winding key.">
+<meta name="description" content="A Christmas and New Year 2027 greeting inside a 3D snow globe: step into the cabin, open the greeting card and play the music box.">
+<meta name="theme-color" content="#3b2d27">
+<meta property="og:title" content="Merry Christmas and a Happy New Year 2027">
+<meta property="og:description" content="An interactive 3D snow globe with a cabin, a greeting card and a music box.">
+<meta property="og:image" content="/icons/icon-512.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+
+<nav>
+ <div class="brand"><img src="icons/icon-192.png" alt="" width="42" height="42">Christmas 2027</div>
+</nav>
+<div id="load"><div><img src="icons/icon-192.png" alt="" width="96" height="96"><p>Preparing the Christmas magic…</p></div></div>
+
+<section class="view" id="v-globe">
+ <div class="blk ttl"><h1>Merry Christmas</h1><div class="rule"></div><p>and a Happy New Year 2027</p></div>
+ <button class="mood" id="bMood" type="button" aria-label="Switch to night" aria-pressed="false"></button>
+</section>
+
+<section class="view" id="v-house"></section>
+<div id="fade"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
